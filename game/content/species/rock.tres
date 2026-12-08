@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SpeciesResource" format=3 uid="uid://dg5heny5l1jj1"]
+
+[ext_resource type="Script" uid="uid://djamiiplbweq2" path="res://content/species_resource.gd" id="1_6nyu7"]
+[ext_resource type="Texture2D" uid="uid://crewqhbouc5vs" path="res://assets/art/monsters/rock.png" id="1_026xv"]
+
+[resource]
+script = ExtResource("1_6nyu7")
+image = ExtResource("1_026xv")
+name = "Pebbles"
+max_hp = 36
+metadata/_custom_type_script = "uid://djamiiplbweq2"

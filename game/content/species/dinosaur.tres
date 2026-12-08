@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SpeciesResource" format=3 uid="uid://bgly3hox37xdi"]
+
+[ext_resource type="Texture2D" uid="uid://tovydk4i6a4q" path="res://assets/art/monsters/dino.png" id="1_1ur2m"]
+[ext_resource type="Script" uid="uid://djamiiplbweq2" path="res://content/species_resource.gd" id="1_iqx8o"]
+
+[resource]
+script = ExtResource("1_iqx8o")
+image = ExtResource("1_1ur2m")
+name = "Dinosaur"
+max_hp = 45
+metadata/_custom_type_script = "uid://djamiiplbweq2"
